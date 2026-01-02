@@ -1,0 +1,3231 @@
+/* Add this to your main CSS file */
+/* custom-overrides.css */
+* {
+  print-color-adjust: exact !important;
+}
+
+
+/* .loginborder
+{
+  border:1px solid #ff9e57; 
+  border-radius: 5px;
+} */
+/* mohit css start  */
+/* .loginborder
+{
+  border:1px solid #ff9e57; 
+  border-radius: 10px;
+box-shadow: 0 2px 5px 0 rgba(0,0,0,0.16),0 2px 10px 0 rgba(0,0,0,0.12);
+} */
+
+.reference span
+{
+color:#11c232;
+font-size:30px ; 
+font-weight:700;
+}
+
+
+.refrencemobile1 input
+{
+  width:100% ;
+  height: 40px;  
+  border-radius: 15px; 
+  border: none;
+  background:#d4d4d4
+}
+
+.refrencemobile1 label
+{
+  font-weight:700; 
+  padding-left:5px;
+}
+
+
+.bgimagee
+{
+  background-image: url(../public/assets/images/mainbackimg.jpg);
+  width:100%;
+  height: 100vh;
+}
+.bgimageeper
+{
+  background-image: url(../public/assets/images/mainbackimg.jpg);
+  width:100%;
+  height: 235vh;
+}
+
+.welcomebackkk h5 
+{
+  color:#11c232;
+  font-weight:600;
+}
+
+.nameee h4
+{
+  color:#11c232;
+  font-weight:700;
+}
+
+.loanid span
+{
+  font-size:10px; 
+  font-weight:700;
+}
+
+
+
+.accountsuff span
+{
+  font-size:9px; 
+  font-weight:750;
+}
+
+.bullets ul{
+  font-size:12px; 
+  padding-left:5px; 
+  font-weight:400;
+}
+
+.fandq span{
+  font-weight:600;
+}
+.fandq a{
+  color:#ff9737;
+}
+
+.profilebtnn input
+  {
+    background:#ff9737; 
+    font-weight:500; 
+    font-size:12px; 
+    border:none; 
+    border-radius:15px; 
+    height:30px; 
+    width:70%;
+  }
+  .emitable 
+  {
+    width:100%;
+  }
+
+  .emitable td
+  {
+    /* width:100%; */
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  .emiborder
+  {
+    height: 250px;
+    border: 1px solid #11c232;
+    border-radius: 10px;
+    margin: 15px;
+  }
+  .loanid span
+  {
+  line-height: 1;
+  }
+  .payyouremi h6
+  {
+  line-height: 0.2;
+  }
+
+  .bulletborder
+  {
+    height:200px;
+    border:1px solid #11c232;
+    border-radius: 10px;
+    margin: 15px;
+  }
+
+
+  @media only screen and (max-width: 600px) 
+  {
+  
+     
+    .loanssbtnn    
+    {
+      text-align: center ;
+    }
+
+    .bureaubtnn 
+    {
+      text-align: center;
+    }
+    .profilebtnn input{
+      margin-right: 0px;
+    }
+    .bureaubtnn input{
+      margin-left: 0px;
+    }
+
+   .emiborder
+   {
+    height:220px;
+   }
+
+   .emitable td 
+   {
+    padding:10px;
+   }
+  }
+
+  .technicalissueee input
+  {
+    height:30px;
+    width:70%;
+    text-align: center;
+    font-weight: 700;
+    font-size: 15px;
+    border-radius: 15px;
+    border: none;
+    background-color: #9ed693;
+  }
+
+  .duebillborder 
+  {
+    border: 1px solid #ffbd59;
+    padding: 10px;
+    box-shadow: 5px 10px #ffbd59;
+    height: 300px;
+    border-radius: 20px;
+  }
+
+  .duebulletborder 
+  {
+    border: 1px solid #ffbd59;
+    padding: 10px;
+    box-shadow: 5px 10px #ffbd59;
+    height: 300px;
+    border-radius: 20px;
+  }
+
+  .dueamnt td
+  {
+    padding:5px 15px;
+  }
+
+  .dueamnt 
+  {
+    border:none; 
+    font-size:12px;
+    font-weight: 700;
+  }
+
+  .paynowbtn input
+  {
+    width: 70%;
+    height:30px;
+    text-align: center;
+    font-weight: 500;
+    background-color:#ff9737;
+    border: none;
+    border-radius: 10px;
+    font-size: 12px;
+  }
+
+  .payfulloadbtn input
+  {
+    width: 70%;
+    height:30px;
+    text-align: center;
+    font-weight: 500;
+    background-color:#ffbd59 ;
+    border: none;
+    border-radius: 10px;
+    font-size: 12px;
+
+  }
+
+  @media only screen and (max-width: 600px) 
+  {
+
+    .duebillborder 
+    {
+      margin:0px 10px;
+    }
+
+    .duebulletborder 
+    {
+      margin:0px 10px;
+    }
+
+  }
+
+.mainboxxxshadow 
+{
+ box-shadow: 5px 10px #9ed693;
+ border: 1px solid #9ed693;
+ border-radius: 5px;
+ padding:10px;
+ margin:10px;
+ position: absolute;
+ background: #fff;
+ z-index: 999;
+ transform: translate(-85%, -8%);
+}
+.mainboxxxshadow .detailsboxx span
+{
+  width:100%;
+}
+.iconnn {
+
+    padding:0px 10px;
+    z-index:999;
+}
+
+.hithere span
+{
+  font-size:13px;
+}
+
+.hightherepara span
+{
+  font-size:13px;
+}
+.welcome{
+  color:#11c232; 
+  font-size: 20px;
+  font-weight: 700
+}
+.login span{
+  font-size:30px;
+   font-weight:700;
+  color:#ff9737;
+}
+.notregistered a{
+  color:#ff9737;
+   font-size: 16px;
+}
+
+.mobilenum input {
+  font-size: 20px;
+  width:100% ; 
+  height: 60px;  
+  border-radius:5px;
+  border: 1px solid;
+}
+.mobilenum button
+{
+  border:none;
+  margin-left:3px;
+  margin-top:40px;
+  font-weight: 700;
+  background-color: #fff;
+}
+.mobilenumm input
+{
+  font-size: 20px;
+  width:100% ; 
+  height: 50px;  
+  border-radius:5px;
+  border: 1px solid;
+  margin-left:15px;
+  margin-top: 0px;
+}
+.mobilenumm label
+{
+  position:relative;
+  left:15px;
+}
+/* new mohit css */
+/* .loginborder
+{
+  border:1px solid #ff9e57; 
+  border-radius: 10px;
+  box-shadow: 0 2px 5px 0 rgba(0,0,0,0.16),0 2px 10px 0 rgba(0,0,0,0.12);
+  background-color: #fff;
+  height: auto;
+} */
+.refrencename1 input
+{
+  width:100% ;
+  height: 50px;  
+  border-radius: 15px; 
+  border: none;
+  background:#d4d4d4
+}
+
+.refrencemobile1 input
+{
+  width:100% ;
+  height: 50px;  
+  border-radius: 15px; 
+  border: none;
+  background:#d4d4d4
+}
+.refrencename1 label
+{
+  font-weight:700; 
+  padding-left:5px;
+}
+.refrencemobile1 label
+{
+  font-weight:700; 
+  padding-left:5px;
+}
+.addressnavbar
+{
+  position:relative;
+  top:-15px;
+  right:-25px;
+}
+
+/* ADDRESS PAGE START FROM HERE  */
+
+.addressheading span
+{
+  color:#11c232; 
+  font-size:25px ; 
+  font-weight:700;
+}
+
+.address  input
+{
+  width:100% ; 
+  height: 60px; 
+  border-radius: 5px; 
+  border:none; 
+  border: 1px solid;
+}
+.address  button
+{
+  height: 50px; 
+  border-radius: 10px; 
+  width:100%;
+  border:none; 
+  font-weight: 600;
+  background-color:#ffc137;
+}
+.address label
+{
+  font-weight:500; 
+}
+.fetchhhh
+{
+  margin-top:32px;
+}
+.consent 
+{
+  font-size: 10px;
+  font-weight: 650;
+  /* text-align: justify; */
+  line-height: 1.2;
+  margin:5px;
+  margin-left:0px;
+}
+
+.allinfo 
+{
+  font-size: 10px;
+  font-weight: 650;
+  text-align: justify;
+  margin:5px;
+  margin-left:0px;
+}
+
+#textformatter
+{
+  padding:10px;
+}
+
+.poweredby span
+{
+  color:#11c232; 
+  font-size:25px ; 
+  font-weight:700;
+}
+
+.yourscore span
+{
+  color:#ff9e57; 
+  font-size:32px ; 
+  font-weight:800;
+}
+
+.score span
+{
+  color:#000; 
+  font-size:27px ; 
+  font-weight:800; 
+} 
+
+.equifaxtable td
+{
+  width:100%;
+}
+
+.loaneligibility input
+{
+  position: fix; 
+  border: 2px solid ; 
+  height: 40px; 
+  width: 100%; 
+  border-radius: 15px; 
+  text-align: center;
+  font-weight: 700;
+}
+
+.continuebtn input
+{
+  border: 1px solid #ffbd59 ;
+  height:40px; 
+  border-radius: 5px; 
+  width: 100%; 
+  background-color: #ffbd59;
+  font-weight: 600;
+}
+
+.whydo span
+{
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.equifaxcolorborder 
+{
+  border: 3px solid #11c232;
+  margin:10px;
+  border-radius: 10px;
+  margin:25px;
+  padding:5px;
+}
+
+
+.poweredby style
+{
+  color:#11c232; 
+  font-size:25px ; 
+  font-weight:700;
+}
+
+.your span
+{
+  color:#11c232; 
+  font-size:32px ; 
+  font-weight:800;
+}
+
+.scoree span
+{
+  color:#000; 
+  font-size:27px ; 
+  font-weight:800; 
+}
+
+.equifaxtable
+{
+  border: none;
+}
+
+.alpha h4
+{
+    position: absolute;
+    margin-top: -530px;
+    color:aliceblue;
+}
+.alpha p
+{
+    position: absolute;
+    margin-top: -450px;
+    color:aliceblue;
+    overflow: hidden;
+    justify-content: center;
+}
+.inputtbox input
+{
+width:80%;
+text-align: center;
+height: 50px;
+border-radius: 10px;
+}
+.getotp a 
+{
+    margin-left:346px ;
+    font-size: 20px;
+    font-weight: 700;
+}
+/* CHANNEL PAGE CSS */
+
+.inputboxxx input
+{
+    width:100%;
+    height:50px;
+    border-radius: 10px;
+    border: 1px solid;
+    text-align: left;
+}
+.alpha
+{
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+.bgimage{
+  padding-right: 0px!important;
+  padding-left: 0px!important;
+
+}
+
+input.check-input
+{
+    width: 18px;
+    height: 18px;
+}
+
+label.termsandcondition 
+{
+    font-size: 12px;
+ 
+}
+/* .bggg 
+{
+    background-color: #33ccff;
+    border: 1px solid black;
+    border-radius: 5px;
+    width:100%;
+} */
+
+/* DASHBOARD PAGE  */
+
+.sidebar {
+    margin: 0;
+  
+    background-color: #f1f1f1;
+    position: fixed;
+    height: 100%;
+    overflow: auto;
+  }
+  
+  .sidebar a {
+    display: block;
+    color: black;
+    padding: 20px 20px;
+    text-decoration: none;
+  }
+
+  .sidebar i {
+    padding:0 20px;
+    text-decoration: none;
+  }
+   
+  
+  .sidebar a:hover:not(.active) {
+    background-color: #555;
+    color: white;
+  }
+  
+ 
+  
+  @media screen and (max-width: 700px) {
+    .sidebar {
+      width: 100%;
+      height: auto;
+      position: relative;
+    }
+    .sidebar a {float: left;}
+  
+  
+  @media screen and (max-width: 400px) {
+    .sidebar a {
+      text-align: center;
+      float: none;
+    }
+  }
+}
+
+.sidebar2 
+{
+    padding-top: 200px;
+}
+
+.firstbox 
+{
+  width:100%;
+  height:200px;
+  border:1px solid black;
+  border-radius: 5px;
+  background-color:#ae862626;
+}
+.secondbox 
+{
+  width:100%;
+  height:200px;
+  border:1px solid black;
+  border-radius: 5px;
+  background-color:#ae862626;
+
+}
+.thirdbox 
+{
+  width:100%;
+  height:200px;
+  border:1px solid black;
+  border-radius: 5px;
+
+  background-color:#ae862626;
+}
+.fourthbox
+{
+  height:200px;
+  width:100%;
+  border:1px solid black;
+  border-radius: 5px;
+}
+
+.fourthbox img
+{
+  padding-left: 20px ;
+  padding-top: 5px;
+}
+.fifthbox
+{
+  height:200px;
+  width:100%;
+  border:1px solid black;
+  border-radius: 5px; 
+}
+
+
+
+/* HEADER CSS STARTS FROM HERE */
+
+.icon i
+{
+  padding:20px 20px;
+}
+.icon a
+{
+  padding:2px 15px;
+  color: black;
+ 
+}
+.dropdown-menu{
+  background: transparent!important;
+}
+
+.navcolor 
+{
+  height:60px;
+  width:100%;
+  background-color:  #d1e0e0;
+}
+
+
+/* LOAN APPLICATION CSS STARTS FROM HERE */
+
+.loanbtn 
+{
+  border: 1px solid;
+  font-weight: 600px;
+  border-radius: 3px;
+  padding:10px 10px; 
+  background: linear-gradient(  hwb(36 0% 20% / 0.893) , #ffbd59);
+  color:#fff;
+
+}
+
+.loannavbar a
+{
+  float: left;
+  padding:10px 10px;
+
+}
+
+
+/* DROP DOWN CSS */
+.form-control{
+  height: 60px !important;
+  border: 1px solid!important;
+}
+.vl {
+  border-left: 1px solid #000;
+  height: 120vh;
+  position: absolute;
+  right: 0px;
+}
+.newloanapplication{
+  width: 80%;
+}
+
+
+/* personal loan details */
+
+
+label.termsandconditionjufinance
+{
+  font-size: 18px;
+}
+
+.submitbuttonn input
+{
+  height: 40px;
+  color: #fff;
+  width:40%;
+  text-align: center;
+  border-radius: 5px;
+  border: 0px solid;
+  background: linear-gradient(to bottom, #e8d096 0%, #ae8626 100%);
+}
+
+.rowborder 
+{
+  border: 3px solid #ae8626;
+  height:300px;
+  border-radius: 5px;
+  position: relative;
+  transform: translate(0%, 30%);
+
+}
+
+.fetchbuttonn input
+{
+  height: 40px;
+  color: #fff;
+  width:50%;
+  text-align: center;
+  border-radius: 5px;
+  border: 0px solid;
+  background: linear-gradient(to bottom, #e8d096 0%, #ae8626 100%);
+}
+
+.kycbox
+{
+  width:100%;
+  height:100%;
+  border: 1px solid #ae8626 ;
+}
+
+.imagebox img
+{
+  height:150px;
+  width: 50%;
+  border: 1px solid black;
+  border-radius: 3px;
+  
+}
+
+
+.imageheading label
+{
+  border: 2px solid;
+  color:#ae8626;
+  padding: 5px;
+}
+
+.aadharimagebox img
+{
+  height:200px;
+  width: 100%;
+  border: 1px solid black;
+  border-radius: 3px;
+}
+
+.panimagebox img
+{
+  height:200px;
+  width: 100%;
+  border: 1px solid black;
+  border-radius: 3px;
+}
+
+.salaryimagebox img
+{
+  height:200px;
+  width: 100%;
+  border: 1px solid black;
+  border-radius: 3px;
+}
+
+.aadharheading label
+{
+  border: 2px solid;
+  color:#ae8626;
+  padding: 5px;
+}
+
+.panheading label
+{
+  border: 2px solid;
+  color:#ae8626;
+  padding: 5px;
+}
+
+.salaryslipheading label
+{
+  border: 2px solid;
+  color:#ae8626;
+  padding: 5px;
+}
+
+
+/* main login page css */
+
+/* .loginbutton input 
+{
+  height:50px;
+  width:100%;
+  color:#1c2120;
+  font-size: 20px;
+  font-weight: 700;
+  border-radius: 5px;
+  justify-content: center;
+  border: 1px solid;
+  background-color: #ffbd59;
+} */
+.loginbutton input {
+  height: 60px;
+  width: 100%;
+  color: #000000;
+  font-size: 20px;
+  font-weight: 500;
+  border-radius: 5px;
+  justify-content: center;
+  border: 0px solid;
+  background-color: #d3d0cc;
+  text-transform: uppercase;
+}
+.loginbutton button
+{
+  height: 60px;
+  width: 100%;
+  color: #000000;
+  font-size: 20px;
+  font-weight: 500;
+  border-radius: 5px;
+  justify-content: center;
+  border: 0px solid;
+  background-color: #d3d0cc;
+  text-transform: uppercase;
+
+}
+
+.signupbutton input 
+{
+  height:50px;
+  width:100%;
+  color:#1c2120;
+  font-size: 20px;
+  font-weight: 700;
+  border-radius: 5px;
+  justify-content: center;
+  border: 1px solid;
+  background-color: #ffbd59;
+
+}
+
+
+
+.logincheckbox span  
+{
+  font-size: 12px;
+  
+}
+
+input.check-inputtt 
+{
+  font-size: 20px;
+}
+
+
+.logincheckbox strong{
+  position: relative;
+  /* top: -2px; */
+  top: -25px;
+  left: 15px;
+}
+.logincheckbox strong{
+  position: relative;
+  /* top: -2px; */
+  top: -25px;
+  left: 15px;
+}
+
+/* PAN VERIFICATION PAGE */
+
+
+.pagesetup
+{
+  padding-top:25px;
+  padding-inline: 15px;
+  
+}
+
+.submittbutton input 
+{
+  height: 60px;
+  width: 100%;
+  color: #000000;
+  font-size: 20px;
+  font-weight: 500;
+  border-radius: 5px;
+  justify-content: center;
+  border: 0px solid;
+  background-color: #d3d0cc;
+  text-transform: uppercase;
+
+}
+
+.pancheckbox input
+{
+ height: 15px;
+ width: 15px;
+}
+
+.modalimageeee img
+{
+  margin-top:  -40px;
+}
+
+/* PRODUCT TYPES  */
+
+.loantypes
+{
+  padding:10px;  
+  background-color: #aaf0b7;
+  border-radius: 25px;
+  justify-content: center;
+  border: none;
+  font-weight:600 ;
+  cursor: pointer;
+}
+
+.loantypes:hover
+{
+  background-color: #96cfa1;
+}
+/* Style for the table */
+.loantableee {
+  width: 100%;
+  border-collapse: collapse; /* Ensures borders are collapsed into a single border */
+}
+
+/* Style for table headers */
+.loantableee th {
+  border: 2px solid #ddd; /* Light gray border for headers */
+  padding: 8px; /* Space around text */
+  background-color: #f4f4f4; /* Light gray background */
+  text-align: left; /* Align text to the left */
+}
+
+/* Style for table cells */
+.loantableee td {
+  border: 1px solid #ddd; /* Light gray border for cells */
+  padding: 8px; /* Space around text */
+}
+
+/* Style for table rows */
+.loantableee tr:nth-child(even) {
+  background-color: #f9f9f9; /* Alternating row colors */
+}
+
+.loantableee tr:hover {
+  background-color: #f1f1f1; /* Highlight row on hover */
+}
+
+
+/* ADDRESS PAGE  */
+
+.addressss input
+{
+  background-color: #d4d4d4;
+}
+
+.addressss input:hover
+{
+  background-color: #d4d4d4;
+  border: none;
+}
+
+/* .loginborderaddress{
+  border: 1px solid #ffbd59;
+  height:85vh;
+  border-radius: 5px;
+} */
+
+.equifaxtable  td
+{
+  /* text-align: right; */
+  padding: 0 25px;
+}
+
+.equifaxcolor 
+{
+  box-shadow: 0 2px 5px 0 rgb(0 0 0 / 76%), 0 2px 10px 0 rgb(62 59 59 / 34%);
+  background: #ebe7e7;
+  margin:0px 10px;
+}
+
+/* .loginborderequifax
+{
+  border: 1px solid #ffbd59;
+  height:92vh;
+  border-radius: 5px;
+
+} */
+
+.equifaxcolor2 
+{
+  box-shadow: 0 1px 5px 0 rgb(0 0 0 / 76%), 0 1px 5px 0 rgb(62 59 59 / 34%);
+  background: #ebe7e7;
+  margin:0px 15px;
+  height:300px;
+ 
+}
+
+/* KYC VERIFICATION */
+
+.dokyc 
+{
+  padding-top: 150px;
+}
+.aggregatorbox
+{
+  background-color: #edecec;
+  border-radius: 5px;
+  margin:0 10px;
+  margin-top: 50px;
+}
+
+.manualuploadbox 
+{
+  background-color: #edecec;
+  border-radius: 5px;
+  margin:0 10px;
+  margin-top: 20px;
+}
+
+.digibox
+{
+  background-color: #edecec;
+  border-radius: 30px;
+  margin:0 10px;
+  margin-top: 100px;
+  height:90px;
+}
+.ckycbox 
+{
+  background-color: #edecec;
+  border-radius: 30px;
+  margin:0 10px;
+  margin-top: 20px;
+  height:90px;
+}
+@media only screen and (max-width: 600px) {
+  .digibox
+  {
+    background-color: #edecec;
+    border-radius: 30px;
+    margin:0 10px;
+    margin-top: 100px;
+    height:90px;
+   
+  }
+  .ckycbox 
+  {
+    background-color: #edecec;
+    border-radius: 30px;
+    margin:0 10px;
+    margin-top: 20px;
+    height:90px;
+  }
+.digibutton input{
+  height: 40px !important; 
+  width:25%!important;  
+  background:#ffbd59!important; 
+  border-radius:10px!important; 
+  color:#000!important; 
+  font-weight:500!important; 
+  border:none!important;
+  position: absolute !important;
+  transform: translate(250%, -140%)!important;
+}
+.ckycbutton input{
+  height:40px!important; 
+  width:25%!important;  
+  background:#ffbd59!important; 
+  border-radius:10px!important; 
+  color:#000!important; 
+  font-weight:500!important; 
+  border:none!important;
+  position: absolute!important;
+  transform: translate(250%, -140%)!important;
+}
+}
+.digibutton input{
+  height:40px; 
+  width:100%;  
+  background:#ffbd59; 
+  border-radius:10px; 
+  color:#000; 
+  font-weight:500; 
+  border:none;
+}
+.ckycbutton input{
+  height:40px; 
+  width:100%;  
+  background:#ffbd59; 
+  border-radius:10px; 
+  color:#000; 
+  font-weight:500; 
+  border:none;
+}
+
+.submitbuttonnn input
+{
+  width:100%;
+  height:40px;
+  border-radius: 5px;
+  background-color:#ffbd59 ;
+  font-weight: 700;
+  justify-content: center;
+  border: 1px solid #ffbd59;
+}
+.submitbuttonnn button
+{
+  width:100%;
+  height:50px;
+  border-radius: 5px;
+  background-color:#ffbd59 ;
+  font-weight: 700;
+  justify-content: center;
+  border: 1px solid #ffbd59;
+  color: #fff;
+  font-size: 25px;
+}
+
+
+@media only screen and (max-width: 600px) 
+  {
+     .checkboxedit
+    {
+      position: absolute;
+      transform: translate(370%, -100%);
+    }
+    .esign span
+    {
+      margin-top: -150px !important;
+      
+    }
+
+  }
+
+
+  /* pay your emi */
+
+/* ################################################################################################################################ */
+.kycheading span
+{
+  color:#11c232; 
+  font-size:22px ; 
+  font-weight:700;
+}
+
+.digilocker h5
+{
+  color: #ffbd59;
+}
+
+.cykc h5
+{
+  color: #ffbd59;
+}
+
+.dokyc span
+{
+  font-size:11px; 
+  font-weight:600;
+}
+
+.dokyc a
+{
+  color: #ffbd59;
+}
+
+.incomeheading span
+{
+  color:#11c232; 
+  font-size:22px ; 
+  font-weight:700;
+}
+
+.salarydetailss span
+{
+  font-size:11px; 
+  font-weight:500
+}
+
+.accountaggregator span
+{
+  font-size:13px; 
+  font-weight:500;
+}
+
+.ultextsize li
+{
+  font-size:13px;
+  list-style:inside;
+  padding: 2px 5px;
+  margin-left: 2px;
+}
+
+.upload input 
+{
+  /* height:40px; 
+  width:100%;  */
+  background:#ffbd59; 
+  border-radius:10px; 
+  color:#000; 
+  font-weight:500; 
+  border:none;
+  display: none;
+}
+
+.verifyusing span
+{
+  font-size:13px; 
+  font-weight:500;
+}
+
+.contbtn input
+{
+  height:40px; 
+  width:90%; 
+  background:#ffbd59; 
+  border-radius:5px; 
+  color:#000; 
+  font-weight:500; 
+  border:none;
+}
+
+.bankdetails span
+{
+  font-size:11px; 
+  font-weight:600;
+}
+
+.upload label
+{
+  background:#ffbd59; 
+  border-radius:5px; 
+  color:#000; 
+  font-weight:500; 
+  border:none;
+  justify-content: center;
+}
+.upload 
+{
+  height:100px;
+}
+.proceed label
+{
+  height:40px;
+  width:100%;
+  background:#ffbd59; 
+  border-radius:5px; 
+  color:#000; 
+  font-weight:500; 
+  border:none;
+  justify-content: center;
+}
+
+.proceed 
+{
+  height:100px;
+}
+
+.proceed input 
+{
+  height:40px; 
+  width:100%; 
+  background:#ffbd59; 
+  border-radius:10px; 
+  color:#000; 
+  font-weight:500; 
+  border:none;
+  display: none;
+}
+
+.sixmonths p
+{
+font-size: 12px;
+line-height:1.5;
+text-align: justify;
+}
+
+.loantable{
+  width: 100%;
+}
+
+
+/* .approvedloan h4 
+{
+  color:#11c232; 
+  font-weight:700;
+} */
+
+.innerborder 
+{
+  height:220px; 
+  border:1px solid #11c232; 
+  border-radius:10px; 
+  margin:0px 10px; 
+  margin-top:80px;
+  background-color:#fff5e6;
+}
+
+.loantablee
+{
+  width: 100%;
+}
+
+.loantablee td 
+{
+  font-weight:700;
+}
+
+.moreinfooo 
+{
+  font-weight:500; 
+  font-size:12px;
+  color:#000;
+}
+
+
+
+.esign p
+{
+  font-weight:700; 
+  font-size:12px;
+}
+
+.esign a
+{
+  color:#ffbd59;
+}
+.lightfont 
+{
+  font-weight: 400!important;
+}
+
+/* PROFESSIONAL DETAILS PAGE  */
+
+.professionalheading span
+{
+  color:#11c232; 
+  font-size:22px ; 
+  font-weight: 700;
+}
+.employmentdetail label
+{
+  font-weight:600; 
+}
+.employmentdetail input
+{
+  width:100% ; 
+  height: 40px;  
+  border-radius: 5px; 
+  border: 1px solid #000; 
+}
+.submitbutton input 
+{
+  width:100% ; 
+  height: 40px;  
+  border-radius: 5px; 
+  border: 1px solid #ffbd59 ; 
+  background:#ffbd59 ; 
+  color:#fff;
+}
+
+/* PROFILE CSS START FROM HERE  */
+
+.Profiledetailssee label
+{
+  font-weight:600; 
+  padding-left:5px;
+}
+.Profiledetailss input
+{
+  width:100% ; 
+  height: 40px;  
+  border-radius:5px; 
+  border: 1px solid #000; 
+}
+
+/* PROFILE CSS END FROM HERE  */
+
+/* BANK DETAILS CSS START FROM HERE */
+
+.bankkdetails label 
+{
+  font-weight:600; 
+}
+
+.bankkdetails input
+{
+  width:100% ; 
+  height: 60px;  
+  border-radius: 5px; 
+  border: 1px solid #000;
+}
+
+.sbmtbtn input 
+{
+  height:40px; 
+  width:100%; 
+  background:#ffbd59; 
+  border-radius:5px; 
+  color:#000; 
+  font-weight:500; 
+  border:none; 
+}
+.sbmtbtn button 
+{
+  height:40px; 
+  width:100%; 
+  background:#ffbd59; 
+  border-radius:5px; 
+  color:#000; 
+  font-weight:700; 
+  border:none; 
+  font-size:20px;
+}
+
+.iagreecheckbox input 
+{
+  line-height:1;
+}
+
+.iagreecheckbox strong
+{
+  font-size:13px;
+}
+
+
+.whywetakeaccntno span{
+  font-size:12px; 
+  font-weight:600;
+}
+.welcomebackkk h5 
+{
+  color:#11c232;
+  font-weight:600;
+}
+
+.nameee h4
+{
+  color:#11c232;
+  font-weight:700;
+}
+
+.loanid span
+{
+  font-size:10px; 
+  font-weight:700;
+}
+
+
+
+.accountsuff span
+{
+  font-size:9px; 
+  font-weight:750;
+}
+
+.bullets ul li{
+  font-size:12px; 
+  padding-left:5px; 
+  font-weight:400;
+}
+.bullets ul{
+padding: 2px;
+list-style:inside;
+}
+
+.fandq span{
+  font-weight:600;
+}
+.fandq a{
+  color:#ff9737;
+}
+
+.profilebtnn input
+  {
+    background:#ff9737; 
+    font-weight:500; 
+    font-size:12px; 
+    border:none; 
+    border-radius:5px; 
+    height:35px; 
+    width:100%;
+
+  }
+
+  .loanssbtnn input
+  {
+    background:#ff9737; 
+    font-weight:500; 
+    font-size:12px; 
+    border:none; 
+    border-radius:15px; 
+    height:30px; 
+    width:80%;
+  }
+
+  .bureaubtnn input
+  {
+    background:#ff9737; 
+    font-weight:500; 
+    font-size:12px; 
+    border:none; 
+    border-radius:15px; 
+    height:30px; 
+    width:80%;
+    margin-left: -5px;
+  }
+
+  .emitable 
+  {
+    width:100%;
+  }
+
+  .emitable td
+  {
+    /* width:100%; */
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  .emiborder
+  {
+    height: 200px;
+    border: 1px solid #11c232;
+    border-radius: 10px;
+    margin: 15px;
+  }
+  .loanid span
+  {
+  line-height: 1;
+  }
+  .payyouremi h6
+  {
+  line-height: 0.2;
+  }
+
+  .bulletborder
+  {
+    height:180px;
+    border:1px solid #11c232;
+    border-radius: 10px;
+    margin: 15px;
+  }
+
+
+  @media only screen and (max-width: 600px) 
+  {
+  
+    .loanssbtnn    
+    {
+      text-align: center ;
+    }
+
+    .bureaubtnn 
+    {
+      text-align: center;
+    }
+    .profilebtnn input{
+      margin-right: 0px;
+    }
+    .bureaubtnn input{
+      margin-left: 0px;
+    }
+
+   .emiborder
+   {
+    height:220px;
+   }
+
+   .emitable td 
+   {
+    padding:10px;
+   }
+  }
+
+  .technicalissueee input
+  {
+    height:30px;
+    width:70%;
+    text-align: center;
+    font-weight: 700;
+    font-size: 15px;
+    border-radius: 15px;
+    border: none;
+    background-color: #9ed693;
+  }
+
+  .duebillborder 
+  {
+    border: 1px solid #ffbd59;
+    padding: 10px;
+    box-shadow: 5px 10px #ffbd59;
+    height: 300px;
+    border-radius: 20px;
+  }
+
+  .duebulletborder 
+  {
+    border: 1px solid #ffbd59;
+    padding: 10px;
+    box-shadow: 5px 10px #ffbd59;
+    height: 300px;
+    border-radius: 20px;
+  }
+
+  .dueamnt td
+  {
+    padding:5px 15px;
+  }
+
+  .dueamnt 
+  {
+    border:none; 
+    font-size:12px;
+    font-weight: 700;
+  }
+
+  .paynowbtn input
+  {
+    width: 70%;
+    height:30px;
+    text-align: center;
+    font-weight: 500;
+    background-color:#ff9737;
+    border: none;
+    border-radius: 10px;
+    font-size: 12px;
+  }
+
+  .payfulloadbtn input
+  {
+    width: 70%;
+    height:30px;
+    text-align: center;
+    font-weight: 500;
+    background-color:#ffbd59 ;
+    border: none;
+    border-radius: 10px;
+    font-size: 12px;
+
+    
+  }
+
+  @media only screen and (max-width: 600px) 
+  {
+
+    .duebillborder 
+    {
+      margin:0px 10px;
+    }
+
+    .duebulletborder 
+    {
+      margin:0px 10px;
+    }
+
+  }
+
+  /* .w3-teal{
+    position: absolute;
+    right: 25px;
+    top: 10px;
+} */
+
+.clientimage img
+{
+    height:100px;
+    width:100px;
+    border-radius: 50%;
+}
+
+.clientname input
+{
+    text-align: center;
+    border: 1px solid #9ed693;
+    font-weight: 600;
+    padding: 5px;
+}
+
+.detailsboxx p
+{
+    text-align: left;
+    border: 1px solid #9ed693;
+    position: relative;
+    padding:5px;
+    font-weight: 600;
+}
+.detailsboxx 
+{
+ width:100% !important;
+}
+.detailsboxx a
+{
+color:#000;
+}
+.detailsboxx a:hover
+{
+text-decoration: none;
+color:#000;
+}
+.mainboxxxshadow .crossbutton span{
+font-size: 40px;
+font-weight: 700;
+}
+.detailsboxx button
+{
+    text-align: center;
+    border: 2px solid #ff9e57;
+    padding:5px;
+    font-weight: 600;
+    background-color: #fff;
+}
+.iconnn a{
+    padding:0px 10px;
+}
+.hithere p
+{
+  font-size:13px;
+}
+.hightherepara p
+{
+  font-size:13px;
+}
+.emiborderrr
+{
+  height: 220px;
+  border: 1px solid #11c232;
+  border-radius: 10px;
+  margin: 15px;
+}
+.bulletborderrr
+{
+  height: 170px;
+  border: 1px solid #11c232;
+  border-radius: 10px;
+  margin: 15px;
+}
+@media only screen and (max-width: 600px) 
+{
+  .emiborderrr 
+  {
+    height: 250px; 
+  }
+
+  .bulletborderrr
+{
+  height: 170px;
+}
+}
+.checkboxx input
+{
+  height:25px; 
+  width:25px;
+  position: relative;
+  top:3px;
+  /* border: 2px solid #11c232!important; */
+  border-radius: 3px;
+}
+/* .checkboxx:checked {
+  background-color:#b3ffff; 
+} */
+.siginbtn input
+{
+  width:100%; 
+  height:30px; 
+  border: 2px solid #11c232; 
+  border-radius:15px; 
+  font-weight:500;
+  color:#000;
+  margin-left:15px;
+  background-color:#ffd699;
+}
+.esignnn span
+{
+  font-weight:700; 
+  font-size:12px;
+}
+@media only screen and (max-width: 600px) 
+{
+
+.emiborderrr
+{
+  top:-50px;
+}
+}
+
+
+.loans span
+{
+  color:#11c232;
+  font-size: 22px;
+  font-weight: 600;
+  /* font-family: 'Times New Roman', Times, serif; */
+}
+
+.loans p{
+  position: absolute;
+  top:14px;
+  left: 25px;
+  color:#11c232
+}
+
+.loanidbox
+{
+  background-color: #edecec;
+  border-radius: 20px;
+  /* width:100%; */
+  height:auto;
+  margin:10px;
+}
+
+.loanidd span
+{
+  font-weight: 700;
+}
+
+
+.loanamountttt th
+{
+  font-weight: 400;
+  font-size: 15px;
+  padding:0 5px;
+}
+
+.loanamountttt td
+{
+  width:80%;
+  font-size: 17px;
+  padding:3px 10px;
+}
+.eyeslashcolor
+{
+  color:#11c232;
+}
+.sidebuttons input 
+{
+  height:30px;
+  width:80%;
+  font-size: 13px;
+  font-weight:700;
+  background: #ffc137;
+  border-radius: 10px;
+  border: none;
+}
+
+.paybtn input 
+{
+  height:30px;
+  width:80%;
+  font-size: 13px;
+  font-weight:700;
+  background: #ffc137;
+  border-radius: 10px;
+  border: none;
+  /* position: relative;
+  top:20px; */
+}
+
+
+.emiidd span
+{
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.emiidbox
+{
+  background-color: #edecec;
+  border-radius: 20px;
+  height:auto;
+  padding:4px;
+  width:100%;
+}
+
+.emiamount th
+{
+  font-weight: 400;
+  font-size: 13px;
+}
+
+.emiamount td
+{
+  width:auto;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 3px;
+}
+
+.totalamouttt input 
+{
+  /* height:25px; */
+  /* width:80%; */
+  border: none;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  /* border-radius: 5px; */
+  background-color: #edecec ;
+}
+
+@media only screen and (max-width: 600px) 
+{
+  .totalamouttt input 
+  {
+   height:25px;
+   width:50px;
+  border: none;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  background-color: #edecec ;
+  position: absolute;
+  top:-75px;
+  right:55px;
+  }
+  
+.emiamount
+{
+  width:50%;
+}
+
+.paybtn input 
+{
+  height:30px;
+  width:20%;
+  font-size: 13px;
+  font-weight:700;
+  background: #ffc137;
+  border-radius: 10px;
+  border: none;
+  position: absolute;
+  right:45px;
+  top:-70px;
+}
+
+
+.loanamountttt
+{
+  width:50%;
+}
+/* .sidebuttons input 
+{
+position: absolute;
+width:;
+top:-45px;
+right:30px;
+} */
+}
+
+
+.capturee input 
+{
+  display: none;
+}
+.capturee img
+{
+  border-radius: 60%;
+}
+
+.capturee 
+{
+  padding-top: 50px;
+}
+
+.whywecapture span
+{
+  font-size: 13px;
+  font-weight: 600;
+  padding-top: 50px;
+}
+
+.whywecapture 
+{
+  padding-top: 100px;
+}
+/* pan verifaction */
+.panverify span
+{
+  color:#11c232;
+  font-size: 22px;
+}
+.veryy
+{
+  color:#ff9737 !important;
+}
+
+.panno label
+{
+  font-weight:700; 
+  font-size: 15px; 
+  color:#000;
+}
+
+.panno input
+{
+  width:100% ; 
+  height: 60px;  
+  border-radius: 10px; 
+  border: 1px solid;
+}
+
+.pancheckbox span
+{
+  font-size: 12px;
+  font-weight: 700;
+  padding:5px;
+  
+}
+
+.pancheckbox input
+{
+  font-weight: 700;
+}
+
+
+.panno select
+{
+  width:100% ; 
+  height: 40px!important;  
+  border-radius: 10px; 
+  border: 1px solid;
+}
+
+.panverify .very 
+{
+  color: #ff9737;
+}
+
+
+
+
+/* Mohit css end  */
+/* prabhat css start  */
+.register span{
+font-size: 30px;
+font-weight: 700;
+color: #11c232;
+}
+.register p{
+  font-size: 30px;
+font-weight: 700;
+color: #ff9737;
+margin-bottom:0rem;
+}
+.smspara{
+  padding: 5px;
+}
+.loactionpara{
+  padding: 5px;
+}
+.pushnotification{
+  padding: 5px;
+}
+.notificationpara{
+  padding: 5px;
+}
+.storagepara{
+  padding: 5px;
+}
+.camerapara{
+  padding: 5px;
+}
+.metadatapara{
+  padding: 5px;
+}
+/* profile css  */
+
+.mainboxxxshadow .detailsboxx span{
+font-size: 20px;
+font-weight: 600;
+width:100%
+}
+.clientimage img
+{
+    height:100px;
+    width:100px;
+    border-radius: 50%;
+}
+
+.clientname input
+{
+    text-align: center;
+    border: 1px solid #9ed693;
+    font-weight: 600;
+    padding: 5px;
+}
+
+/* .detailsboxx input
+{
+    text-align: left;
+    border: 1px solid #9ed693;
+    padding:5px;
+    font-weight: 600;
+    border-radius: 3px;
+   
+} */
+.iconnn a{
+    
+    padding:0px 10px;
+}
+
+/* .mainboxxxshadow 
+{
+ box-shadow: 5px 10px #9ed693;
+ border: 1px solid #9ed693;
+ border-radius: 5px;
+ padding:10px;
+ margin:10px;
+ position: absolute;
+ background: #fff;
+ z-index: 999;
+ transform: translate(22%, -20%);
+ width: 75%;
+} */
+/* } */
+
+.w3-teal button
+{
+  background-color: #ff9737;
+  color:#fff;
+  border: none;
+  cursor:pointer;
+  width: 25px;
+}
+/* .crossbutton button{
+  width: 25px;
+  border: 2px solid #ff9737;
+} */
+.crossbutton span{
+  color: #ff9737;
+  position: relative;
+  top: -25px;
+  right: 10px;
+}
+/* profile css end  */
+/* digilocker css  */
+.verifybox 
+{
+  height:200px;
+  border:1px solid #11c232;
+  padding:5px;
+  margin:10px;
+  margin-top:50px;
+  border-radius: 15px;
+
+}
+.verifyboxxx
+{
+  height:auto;
+  border:1px solid #11c232;
+  padding:10px;
+  margin:10px;
+  margin-top:50px;
+  border-radius: 15px;
+
+}
+.verifyyyy label
+{
+  font-weight:500; 
+
+}
+.verifyyyy input
+{
+  height: 40px;  
+  border-radius: 5px; 
+  border: 1px solid #000; 
+  width:100%;
+}
+.verifyyyy{
+  padding:10px;
+}
+
+.submitbuttonnn input
+{
+  height: 40px;  
+  border-radius: 5px; 
+  border: 1px solid #000; 
+  width:100%;
+  background-color:  #ff9737;
+  font-weight: 600;
+  color: #fff; 
+}
+.submitbuttonnn 
+{
+  padding:10px;
+}
+.imagesliderrrr{
+  position: relative;
+  transform: translate(0%,0%);
+}
+/* digilocker css end  */
+
+/* MODAL CSS START FROM HERE */
+
+.modalborder 
+{
+  border:1px solid #11c232;
+  border-radius: 10px;
+  height:250px;
+  width:100%;
+}
+.modalborderr 
+{
+  border:1px solid #11c232;
+  border-radius: 10px;
+  height:200px;
+  width:100%;
+  background-color: #fff8f1;
+  
+}
+
+.modalimageee img
+{
+   margin-top:-40px;
+}
+
+.popuptext strong
+{
+padding-top:50px;
+}
+
+.selfiepopupimage 
+{
+  margin-top:-40px;
+  background-color: #fff;
+  border-radius: 50%;
+  border:1.5px solid #11c232;
+  height:50px;
+  width:50px;
+  text-align: center;
+}
+.selfiepopupimage  img
+{
+ padding-top: 10px;
+}
+.modalfooterdesign
+{
+  background-color: #fff;
+  border-radius: 50%;
+  border:1.5px solid #11c232;
+  height:50px;
+  width:50px;
+  /* text-align: center; */
+  position: relative;
+  margin:0 auto;
+  margin-top: -15px;
+}
+.modalfooterdesign img
+{
+ text-align: center;
+ padding-top: 10px;
+
+}
+.resendbutton button{
+  border-radius: 5px;
+  margin-left: 5px;
+  padding: 3px;
+}
+
+.loantypesss td
+{
+  padding:0 15px;
+}
+
+.submittbtn  button
+{
+  height:50px;
+  width:100%;
+  color:#1c2120;
+  font-size: 20px;
+  font-weight: 700;
+  border-radius: 5px;
+  justify-content: center;
+  border: 1px solid;
+  background-color: #ffbd59;
+}
+/* LOAN TYPES */
+.loanbuttons button
+{
+  background-color:#aaf0b7 ;
+  font-weight: 700;
+  border-radius: 15px;
+  border:none;
+  width:100%;
+  height:40px;  
+}
+.loantypesbuttons 
+{
+  padding-top:50px;
+}
+
+/* LOGIN PAGE CSS */
+
+ #mobileno {
+  padding-left: 10px;
+}
+.mobilenum label
+{
+  font-weight: 600;
+}
+.stardesign
+{
+  color:#ff1a1a;
+  padding-left: 3px;
+}
+
+/* REGISTER PAGE START FROM HERE */
+.register .accounttt
+{
+  color:#ff9e57;
+  padding:5px;
+}
+.mobilenumm label
+{
+  font-weight: 600;
+}
+
+.mobilenumregisterr input
+{
+  font-size: 20px;
+  width:100% ; 
+  height: 60px;  
+  border-radius:5px;
+  border: 1px solid;
+}
+.mobilenumregisterr label
+{
+  font-weight: 600;
+}
+#nameee
+{
+  padding-left: 10px;
+}
+#emailll
+{
+  padding-left: 10px;
+}
+
+/* PERMISSION PAGE */
+
+.permission span
+{
+  color:#ffbd59;
+  font-size: 22px;
+}
+
+.permissionpara p
+{
+  margin:10px;
+  /* padding-left:12px; */
+  font-size: 14px;
+}
+.termscheckbox span
+{
+  font-weight: 600;
+  font-size: 12px;
+}
+.jumsfl p
+{
+  font-size: 14px;
+}
+/* HEADER CSS START FROM HERE */
+
+.iconnn li
+{
+  list-style-type: none;
+  display:inline-flex;
+  padding:15px;
+  position:relative;
+  top:20px;
+  font-size:25px;
+}
+.facebookcolor
+{
+  color:#3a44f5;
+}
+.instacolor
+{
+color:#ff004d;
+}
+.xcolor
+{
+  color:#000;
+}
+
+/* MODAL POPUP BUTTONS */
+
+#closebutton
+{
+  color:#fff;
+  background-color: #ff9e57;
+  border-radius: 5px;
+  padding:7px;
+  border: none;
+}
+#okaybutton
+{
+  color:#fff;
+  background-color: #ff9e57;
+  border-radius: 5px;
+  padding:5px;
+  border: none;
+}
+
+/* OTP page css */
+#otpp
+{
+  padding:10px;
+}
+
+.movevalue
+{
+  padding:10px;
+}
+.address select{
+  height: 60px;
+  width: 100%;
+  background-color: #d4d4d4;
+  border-radius: 5px;
+}
+.score h1{
+  color: #11c232;
+  font-weight: 700;
+}
+.logos img{
+  width: 150px;
+  height: 100px;
+}
+.digibutton button{
+  border: 1px solid #dfdfdf;
+  background-color: #ff9737;
+  padding: 0px 20px;
+  border-radius: 44px;
+  font-size: 30px;
+}
+.aadharlogos img{
+  width: 250px;
+  height: 160px;
+}
+.digisucessmessagebox
+{
+  border:2px solid #11c232;
+  background-color: #fff;
+  border-radius: 5px;
+  position: relative;
+  top:100px;
+}
+.thankyou span
+{
+  color:#ff9737;
+  font-weight: 600;
+  font-size: 22px;
+}
+.youraadhar p
+{
+ font-weight: 500;
+ font-size:14px;
+}
+.okbutton button
+{
+ background-color: #ffbd59;
+ padding:5px;
+ width:fit-content;
+ border:none;
+ border-radius: 5px;
+ font-weight: 500;
+}
+.proceedbtn{
+  text-align: center;
+}
+
+.submitbtn
+{
+ background-color: #ffbd59;
+ padding:5px;
+ width:100%;
+ text-align: center;
+ border:none;
+ border-radius: 5px;
+ font-weight: 500;
+}
+.submitbtn a{
+  color: #000;
+}
+
+.clcikhere button
+{
+ background-color: #ffbd59;
+ width:100%;
+ padding: 10px;
+ position: relative;
+ margin: 0 auto;
+ border:none;
+ border-radius: 5px;
+ font-weight: 500;
+}
+/* KYC PAGE CSS */
+/* .digibutton button
+{
+  background-color: #a7a4a0;
+  padding:5px;
+  border:none;
+ border-radius: 5px;
+ font-weight: 500;
+ position: relative;
+ color: #fff;
+ left:25%
+} */
+
+/* INCOME VERIFY PAGE */
+
+.proceed button
+{
+  background-color: #ffbd59;
+  padding:5px;
+  border:none;
+ border-radius: 5px;
+ font-weight: 500;
+ position: relative;
+ right:-5px;
+}
+.transid input
+{
+width:90%;
+}
+.onemoneyconsent table{
+  width: 100%;
+  border-radius: 5px;
+}
+.onemoneyconsent th{
+  width: 100%;
+  border: 2px solid;
+  padding: 10px;
+  font-weight: 700;
+}
+.onemoneyconsent td{
+  width: 100%;
+  border: 2px solid;
+  padding: 0 10px;
+  font-weight: 600;
+}
+.approvedloantable td
+{
+width:65%;
+}
+.professionalheading span
+{
+  color:#11c232; 
+  font-size:22px ; 
+}
+
+.employmentdetail label
+{
+  font-weight:600; 
+}
+
+.employmentdetail input
+{
+  width:100% ; 
+  height: 60px;  
+  border-radius: 5px; 
+  border: 1px solid#000;
+}
+.loader {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border: 16px solid #f3f3f3;
+  border-radius: 50%;
+  border-top: 16px solid #3498db;
+  width: 120px;
+  height: 120px;
+  -webkit-animation: spin 2s linear infinite;
+  animation: spin 2s linear infinite;
+}
+
+@-webkit-keyframes spin {
+  0% { -webkit-transform: rotate(0deg); }
+  100% { -webkit-transform: rotate(360deg); }
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+
+/* ARROW CSS START  FROM HERE */
+.backarrow a 
+{
+  color:#11c232;
+}
+.backarrow a:hover
+{
+  color:#ffbd59;
+}
+
+/* ARROW CSS START  FROM HERE */
+.backarrow a 
+{
+  color:#11c232;
+}
+.backarrow a:hover
+{
+  color:#ffbd59;
+}
+
+/* PRODUCT TYPES  */
+.productheading span
+{
+  color:#ffbd59;
+  font-size: 22px;
+}
+
+/* APPROVED PAGE */
+
+.approvedloan span
+{
+  color:#11c232; 
+  font-size:22px;
+  font-weight: 700;
+}
+
+/* SELFIE PAGE CSS */
+.uploadbutton button 
+{
+  height:50px;
+  /* width:100%; */
+  color:#1c2120;
+  font-size: 20px;
+  font-weight: 700;
+  border-radius: 5px;
+  justify-content: center;
+  border:none;
+  background-color: #ffbd59;
+  padding:10px;
+}
+.selfie span
+{
+  font-weight: 700;
+  font-size: 22px;
+  color:#11c232;
+}
+
+/* APPROVEL PAGE POPUP CSS START FROM HERE  */
+/* .custom-modal {
+  max-width: fit-content; 
+  height: auto;    
+  margin:auto;       
+} */
+
+
+
+
+/* APPROVEL PAGE POPUP CSS END HERE  */
+
+/* KEY FACT STATEMENT PAGE START FROM HERE  */
+.table-container {
+  width: auto;
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.payment-table {
+  width: 80%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
+
+.payment-table th,
+.payment-table td {
+  border: 1px solid black;
+  padding: 8px;
+  text-align: left;
+}
+
+.payment-table th {
+  /* background-color: #f2f2f2; */
+  text-align: center;
+  font-weight: bold;
+}
+
+.section-header {
+  /* background-color: #e0e0e0; */
+  text-align: center;
+  font-weight: bold;
+  padding: 10px;
+}
+.approvedloan{
+  z-index: 10;
+  /* position: relative; */
+}
+.modelrrr{
+  z-index: 999;
+  position: relative;
+  background-color: #fff;
+  height: 100vh;
+}
+.prabhat{
+  height: 200px!important;
+}
+.removetabledots
+{
+  list-style-type: none;
+}
+/* .paddingtable
+{
+  margin:10px;
+  padding:10px;
+} */
+.sanctiontable {
+  width: auto;
+  /* display: flex; */
+  justify-content: center;
+  /* margin: 20px 0; */
+}
+
+.sanction {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
+
+.sanction th,
+.sanction td {
+  border: 1px solid black;
+  padding: 0 20px;
+  text-align:justify;
+  /* margin:20px; */
+  /* justify-content: center; */
+}
+
+.sanction th {
+  /* background-color: #f2f2f2; */
+  text-align: center;
+  font-weight: bold;
+}
+
+.repaymentscheduleee
+{
+  width:100%;
+  /* border:1px solid #000; */
+}
+.repaymentscheduleee th
+{
+ border:1px solid #000;
+ padding:5px;
+}
+.repaymentscheduleee td
+{
+  border:1px solid #000;
+  padding:5px;
+}
+.modelpopp{
+  height: 13vh!important;
+  background-color: #fff;
+  width: 90%;
+  border: 2px solid #11c232;
+  margin: 0 auto;
+  position: relative;
+  margin-top: 20px;
+}
+
+.ReactModal__Overlay{
+  background-color: #7b756b!important;
+}
+
+/* LOAN INFO TABLE */
+
+.tableinfo  tr
+{
+border: 2px solid #ffbd59;
+padding: 5px;
+width:100%;
+}
+.tableinfo  td
+{
+border: 2px solid #ffbd59;
+font-size: 14px;
+font-weight:700;
+width:100%;
+padding: 15px 10px;
+}
+.tableinfo  th
+{
+  border: 2px solid #ffbd59;
+  background:#9ed693;
+  padding: 5px;
+}
+.tableinfo  ul
+{
+  font-weight:400;
+  list-style-type: none;
+}
+.tableinfo ul li{
+padding: 10px;
+}
+
+/* LOAN INFO TABLE END HERE */
+
+/* CUSTOMER EMI PAGE  TABLE START HERE */
+.emitablee td
+{
+  width:70%;
+  padding:4px;
+}
+.emitablee tr
+{
+  padding:0 10px;
+}
+/* CUSTOMER EMI PAGE  TABLE END HERE */
+
+/* LOAN STATEMENT PDF PAGE START HERE */
+.statementandcustomerid li
+{
+list-style-type: none;
+}
+.customerdetailtable  tr
+{
+border: 1px solid #000;
+width:100%;
+}
+.customerdetailtable  td
+{
+border: 1px solid #000;
+font-size: 14px;
+font-weight:700;
+width:100%;
+padding:  5px 8px;
+}
+.customerdetailtable  th
+{
+  border: 1px solid #000;
+  padding: 5px;
+
+}
+.backgroundcolor
+{
+  background-color: 	#ccf2ff;
+  font-size: 20px;
+}
+.downloadcolor
+{
+  color:#fff;
+}
+/* LOAN STATEMENT PDF PAGE START HERE */
+
+/* CLICK HERE PDF,S POPUP */
+#clickherecolor
+{
+color:#ff9e57;
+font-weight: 700;
+}
+
+.moreinfoo
+{
+  color:#11c232;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* LOADER CSS START  */
+
+/* .loaderimage img 
+{
+position: absolute;
+transform: translate(150%,250%);
+z-index: 999999;
+background-color:#ede0e0;
+} */
+
+/* END HERE */
+
+.loaderimage {
+  position: fixed; /* Ensures it covers the entire viewport */
+  top: 0;
+  left: 0;
+  width: 100vw; /* 100% of the viewport width */
+  height: 100vh; /* 100% of the viewport height */
+  background-color: rgba(0, 0, 0, .5); /* Slight opacity for background */
+  z-index: 999999; /* Ensure it's on top of everything */
+  display: flex;
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+}
+
+.loaderimage img {
+  position: relative;
+  transform: translate(75%, -100%); /* Centering image, no translation needed */
+}
+.loaderimage p
+{
+  position: relative;
+  transform: translate(-25%,-100%);
+  font-size: 25px;
+  color:#fff;
+}
+
+/* TRANSUNION PAGE START */
+.loaneligibility p{
+  border: 2px solid #000;
+  border-radius: 10px;
+  padding: 4px;
+  text-align: center;
+  font-weight: 700;
+}
+/* TRANSUNION PAGE END */
+
+.okbutton a{
+  width: auto;
+  background-color: #ffbd59;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: #000;
+}
+
+/* FandQ Css */
+.fandqbox 
+{
+border: 2px solid #11c232;
+border-radius: 5px 15px 5px 15px;
+width:auto;
+height:auto;
+padding:5px;
+margin:0px 10px;
+}
+.fandqboxheading span
+{
+color:#11c232;
+font-weight: 700;
+font-size: 22px;
+}
+.fandqcollapse 
+{
+  padding:10px;
+  margin-top: 5px;
+  border-radius: 5px 15px 5px 15px;
+  border:2px solid #ffc107;
+  margin:5px -11px;
+}
+.fandqbox span
+{
+  cursor: pointer;
+  font-weight: 600;
+} 
+/* FandQ Css */
+.profile{
+margin-left: 10px;
+}
+.allemi{
+  margin-right: 10px;
+}
+
+.proceedbtn 
+{
+  width:auto;
+  height:50%;
+  background-color: #ffbd59;
+  border:none;
+  padding:5px;
+  border-radius: 5px;
+  font-weight: 600;
+}
+.addresssave{
+  text-align: center;
+}
+.headingweb span{
+  font-size: 25px;
+}
+.backarrow a{
+  font-size: 25px;
+}
+.companynamee select{
+  width:100%;
+  height: 70px;
+  font-size: 22px;
+  border-radius: 5px;
+}
+.companynamee label{
+  font-size: 25px;
+}
+
+
+/* document upload  */
+.documentupload-container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.document .img-preview {
+  max-height: 250px;
+  max-width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.document .video-preview {
+  max-width: 100%;
+  max-height: 300px;
+  border-radius: 10px;
+}
+
+.document .preview-box {
+  margin-top: 1rem;
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px dashed #ccc;
+}
+
+.document .back-arrow {
+  font-size: 1.2rem;
+  color: #333;
+  text-decoration: none;
+  margin-right: auto;
+}
+
+.document .highlight {
+  color: #007bff;
+}
+
+.documentcard .doc-card {
+  background-color: #fff;
+  border: 1px solid #e4e4e4;
+  border-radius: 10px;
+}
+
+.documentcard .d-flex {
+  display: flex;
+  justify-content: space-between;
+}
+
+.documentcard .form-control {
+  width: 100%;
+}
+
+.documentcard button {
+  width: 100%;
+}
+/* document upload end  */
+.selectallfield{
+  height: 60px;
+  width: 100%;
+  border: 1px solid;
+}
+.selectallfield:active{
+  height: 60px;
+  width: 100%;
+  border: 2px solid;
+}
+/* Add this CSS to your App.css or relevant stylesheet */
+.loader-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999; /* Make sure it is on top of other elements */
+}
+.loader-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.bLjrEU {
+  position:absolute;
+  left: 35%;
+  top: 45%;
+}
+
+/* customer List */
+.customerlist{
+  cursor: pointer;
+    font-size: xx-large;
+}
+.customerlonlist{
+  cursor: pointer;
+  font-size: xx-large;
+}
+.customer-card {
+  cursor: pointer;
+  border-left: 5px solid #28a745;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.customer-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+.repaymentlist{
+  margin-top: 20px!important;
+}
+
+/* upload css  */
+.img-preview {
+  max-width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.video-preview {
+  max-width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.highlight {
+  color: #007bff;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.documentbutton .btn{
+  width: 100%;
+  height: 69px;
+  font-size: 35px;
+  font-weight: 700;
+}
+.documentcard .card{
+  width: 80%;
+  margin: 0 auto;
+}
+/* upload css end  */
+
+
+/* payment section start  */
+.repayments select{
+width: 100%;
+    height: 65px;
+    border: 2px solid;
+    border-radius: 5px;
+}
+
+
+.splash-screen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 2rem;
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">JUMSF</string>
+    <string name="title_activity_main">JUMSF</string>
+    <string name="package_name">com.jumsf.app</string>
+    <string name="custom_url_scheme">com.jumsf.app</string>
+</resources>
